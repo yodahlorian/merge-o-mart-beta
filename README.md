@@ -40,6 +40,10 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.2 - 2026-12-07
+
+- New app icon and launch screen.
+
 ### 0.2.1 - 2026-12-07
 
 - Settings polish.

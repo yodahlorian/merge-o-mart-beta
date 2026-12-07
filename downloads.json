@@ -1,10 +1,15 @@
 {
- "retired": 2,
+ "retired": 4,
  "history": [
   {
    "asset": "MergeOMart-0.2.0.ipa",
    "downloads": 2,
    "retired": "2026-12-07 15:13:35"
+  },
+  {
+   "asset": "MergeOMart-0.2.1.ipa",
+   "downloads": 2,
+   "retired": "2026-12-07 16:08:30"
   }
  ]
 }
