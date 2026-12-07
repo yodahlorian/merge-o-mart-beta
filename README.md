@@ -1,0 +1,49 @@
+# Merge-O-Mart - iPhone beta
+
+**Tomorrow's Shop, Today!**
+
+[![This beta](https://img.shields.io/github/downloads/yodahlorian/merge-o-mart-beta/latest/total?label=this%20beta&color=2ba6a0)](../../releases/latest)
+[![Earlier betas](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fyodahlorian%2Fmerge-o-mart-beta%2Fmain%2Fdownloads.json&query=%24.retired&label=earlier%20betas&color=6a7f99)](downloads.json)
+
+Downloads count AltStore / SideStore installs and direct downloads together.
+
+A retro-future roadside rocket stop, a fast-talking salesbot named SAL, and a board full of things to merge. Tap the machines,
+merge two of the same into something better, and keep a frontier full of odd customers outfitted. Beta by **Devious Developments**.
+
+## Install with SideStore (updates itself)
+
+1. In **[SideStore](https://sidestore.io)** -> **Sources** -> **+**, add this source:
+   `https://raw.githubusercontent.com/yodahlorian/deviousdevelopments/main/source.json`
+2. Open **Devious Developments** -> **Merge-O-Mart** -> **Free / Get**. New betas show up as updates.
+
+## Or AltStore
+
+Add the same source in **AltStore** -> Sources -> +. It works exactly like SideStore.
+
+## Or Sideloadly (Windows / macOS)
+
+1. Install **[Sideloadly](https://sideloadly.io)** on your computer (Windows also needs iTunes from apple.com, not the Microsoft Store).
+2. Download the newest `MergeOMart-<version>.ipa` from **[Releases -> Latest](../../releases/latest)**.
+3. Plug your iPhone in with a cable, unlock it and tap **Trust** if it asks.
+4. Open Sideloadly, drag the `.ipa` onto it, enter your Apple ID and press **Start**.
+5. On the phone: **Settings -> General -> VPN & Device Management** -> tap your Apple ID -> **Trust**.
+6. iOS 16 and newer: **Settings -> Privacy & Security -> Developer Mode** -> on (the phone restarts).
+
+Each new beta replaces the file (one release, one file).
+
+## How to play
+
+Tap a machine to make stock. Drag two of the same item together to merge them into the next one. Fill the orders at the top.
+Cobwebbed items are freed by merging the same item onto them.
+
+## Changelog
+
+
+
+### 0.2.0 - 2026-12-07
+
+- First iPhone beta.
+- Merge two of the same item into something better, run the 7x9 board, fill customer orders and the story missions.
+- Six animated machines: Soda fountain, Diner grill, Armory bench, Suit press, Rocket garage, Robot lab.
+- Weekly event: the Static Sale. Seasonal event: the Solar Scout Jamboree, with its own camp board.
+- Cloud save: play on your phone and your PC with one save (Settings > Cloud save, email + code, no password).
