@@ -10,6 +10,9 @@ Downloads count AltStore / SideStore installs and direct downloads together.
 A retro-future roadside rocket stop, a fast-talking salesbot named SAL, and a board full of things to merge. Tap the machines,
 merge two of the same into something better, and keep a frontier full of odd customers outfitted. Beta by **Devious Developments**.
 
+**Play on PC:** [github.com/yodahlorian/merge-o-mart](https://github.com/yodahlorian/merge-o-mart/releases/latest)
+**On Android:** the [android release](../../releases/tag/android) holds the .apk (open it on your phone; updates install over it).
+
 ## Install with SideStore (updates itself)
 
 1. In **[SideStore](https://sidestore.io)** -> **Sources** -> **+**, add this source:
