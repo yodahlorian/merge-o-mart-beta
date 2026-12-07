@@ -43,6 +43,10 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.3 - 2026-12-07
+
+- Fixes the SideStore install check (the app's permission notes were blank).
+
 ### 0.2.2 - 2026-12-07
 
 - New app icon and launch screen.
