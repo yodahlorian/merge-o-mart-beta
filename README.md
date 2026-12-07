@@ -40,6 +40,10 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.1 - 2026-12-07
+
+- Settings polish.
+
 ### 0.2.0 - 2026-12-07
 
 - First iPhone beta.
