@@ -43,6 +43,17 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.6 - 2026-12-07
+
+- SAL walks you through the shop when you start. Replay it any time from Settings.
+- Orders show green check marks on the items you already have, on the card and on the board. A ready order says TAP TO TURN IN.
+- The dock works like tabs: switch between Missions, Storage, Shop, Library and Perks without closing. X closes.
+- Bigger, centered dock buttons, with a count of everything ready to turn in.
+- Missions has Story, Orders, Dailies and Trips tabs: every customer order, three dailies a day, and side trips with a real success chance.
+- Tap energy, coins or gems to see what they do and when energy refills.
+- The Library is bigger and adds Machines (every machine, animated) and Characters (the whole cast, unlocked as you meet them).
+- Starting stock now counts as found in the Library.
+
 ### 0.2.5 - 2026-12-07
 
 - The whole cast is drawn: every story character with moods, the regulars and all 40 daily customers.
