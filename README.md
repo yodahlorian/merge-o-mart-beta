@@ -43,6 +43,11 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.5 - 2026-12-07
+
+- The whole cast is drawn: every story character with moods, the regulars and all 40 daily customers.
+- Regulars now drop by as customers.
+
 ### 0.2.4 - 2026-12-07
 
 - The order cards at the top no longer flicker or disappear when you tap the board.
