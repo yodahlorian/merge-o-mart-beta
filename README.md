@@ -43,6 +43,10 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.7 - 2026-12-07
+
+- The Library only shows items you have made yourself, by merging or from a machine. Cobwebbed stock no longer counts.
+
 ### 0.2.6 - 2026-12-07
 
 - SAL walks you through the shop when you start. Replay it any time from Settings.
