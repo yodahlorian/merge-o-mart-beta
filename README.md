@@ -43,6 +43,17 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.16 - 2026-12-16
+
+- Hourglasses speed up crates too: drop one on a crate to start it unpacking and take its time off the wait. Whatever the crate doesn't need stays in the hourglass.
+
+### 0.2.16 - 2026-12-16
+
+- Hourglasses speed up crates too: drop one on a crate to start it unpacking and take its time off the wait. Whatever the crate doesn't need stays in the hourglass.
+- When a weekly event's last prize is claimed, its machine rolls away and leftover tokens turn into coins.
+- When a seasonal event's whole track is done, you choose: END EVENT now, or PLAY ENDLESS for rewards every 80 points (coins and energy, sometimes gems or XP; no more machines).
+- The event banner shows the right season after a switch.
+
 ### 0.2.15 - 2026-12-16
 
 - HOURGLASSES: any two merge into one holding their total time. Drag it onto a machine to fill that machine to the brim; whatever is left stays in the hourglass. Merged hourglasses get their own time-bank look. Prize hourglasses are smaller to match the 1-minute charges.
