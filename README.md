@@ -43,6 +43,17 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.14 - 2026-12-15
+
+- NEW WEEKLY EVENT: METEOR SHOWER NIGHT with Dr. Volta. Her Star Scope catches stardust: merge it from a star speck up to a comet, cash it in, climb the prize track. Weekly events now take turns.
+- NEW SEASONAL EVENT: FROST PLANET HOLIDAY, two weeks in the holiday workshop with its own board and energy (cocoa cups). A gift wrapper and a snow cannon (8 levels each), Gifts and Snow chains (10 tiers each), 12 holiday tasks with the cast, a 30-step track, and two keepsakes: a frost scarf for SAL and a Cocoa Fountain for your main board.
+- Seasonal events open on their own dates through the year. Keepsakes stay forever, and SAL wears all of them.
+- The event banner's count and bar update as you cash in tokens (it froze before).
+- Long countdowns read in days and hours.
+- SAL's scout hat sits properly on his head.
+- The X2 battery pulses instead of spinning.
+- Cheats: collapsible sections, and every item, bonus, machine and event piece can be spawned.
+
 ### 0.2.13 - 2026-12-15
 
 - The Jamboree campfire burns with real, flickering fire: on the board, the banner, the camp page and in the Library.
