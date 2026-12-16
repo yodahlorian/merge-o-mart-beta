@@ -43,6 +43,12 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.9 - 2026-12-15
+
+- Energy over the cap was never lost, but it looked like it: the bar now turns orange and shows how much extra you hold.
+- Library gem tags on the tabs are no longer cut off at the top.
+- The energy tip box fits all its text.
+
 ### 0.2.8 - 2026-12-15
 
 - The game fills the whole screen: no more black bars, and the splash screen is full height.

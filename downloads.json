@@ -1,5 +1,5 @@
 {
- "retired": 22,
+ "retired": 26,
  "history": [
   {
    "asset": "MergeOMart-0.2.0.ipa",
@@ -82,6 +82,16 @@
    "asset": "MergeOMart-0.2.7.apk",
    "downloads": 1,
    "retired": "2026-12-15 19:40:48"
+  },
+  {
+   "asset": "MergeOMart-0.2.8.ipa",
+   "downloads": 3,
+   "retired": "2026-12-15 20:03:57"
+  },
+  {
+   "asset": "MergeOMart-0.2.8.apk",
+   "downloads": 1,
+   "retired": "2026-12-15 20:03:57"
   }
  ],
  "self": {},
