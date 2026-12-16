@@ -43,6 +43,12 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.13 - 2026-12-15
+
+- The Jamboree campfire burns with real, flickering fire: on the board, the banner, the camp page and in the Library.
+- SAL's keepsake scout hat is a proper 3D campaign hat.
+- The cheat menu has event cheats: start the sale, stamps, next sale prize, catcher, start or enter the Jamboree, badges, camp points, scout tasks, camp machines, keepsakes, rush orders and the reward spot. Stamps can be spawned too.
+
 ### 0.2.12 - 2026-12-15
 
 - Storage grows with every slot you buy.
