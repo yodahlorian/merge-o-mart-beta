@@ -43,6 +43,17 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.15 - 2026-12-16
+
+- HOURGLASSES: any two merge into one holding their total time. Drag it onto a machine to fill that machine to the brim; whatever is left stays in the hourglass. Merged hourglasses get their own time-bank look. Prize hourglasses are smaller to match the 1-minute charges.
+- NEW TOOLS: the ATOMIC BOOSTER lifts an item one tier, the ATOM SPLITTER splits an item into two of the tier below. Find them in crates or buy them in the shop.
+- Every machine type has its own coloured halo: drinks blue, food green, weapons red, gear orange, rides yellow, robots purple, events gold. Their items glow softly in the same colour.
+- Machines make 4 times as much per charge set.
+- EVENT BETS: the first time you open an event, bet 100, 250 or 500 gems (or not). Finish every reward tier and win 5 times your bet.
+- Every event has enough tasks and orders to finish its whole reward track: seasonal events keep handing out bonus tasks until the last tier.
+- Side trips can be called home early with gems, cheaper the closer they are to coming back.
+- Animations no longer all peak at the same moment.
+
 ### 0.2.14 - 2026-12-15
 
 - NEW WEEKLY EVENT: METEOR SHOWER NIGHT with Dr. Volta. Her Star Scope catches stardust: merge it from a star speck up to a comet, cash it in, climb the prize track. Weekly events now take turns.
