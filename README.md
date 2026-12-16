@@ -43,6 +43,27 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.8 - 2026-12-15
+
+- The game fills the whole screen: no more black bars, and the splash screen is full height.
+- New main menu with Play, Options and Discord, starring SAL and the cast.
+- Tap once to select an item and see everything about it; tap it again to use it.
+- Bigger item panel with what the item is, what it merges into and its buttons. Bigger dock icons.
+- Machines bank charge sets: higher levels store more, so coming back after a while means real stock to tap.
+- The reward spot (bottom left): level-up gifts, event prizes, trip finds and shop buys wait there. Tap it to place the next one, or drag it onto a square.
+- The boost button is now the battery: X1 normal, X2 spinning, X4 crackling with lightning.
+- Energy refill time sits inside the energy bar. Coin and gem counters grow with the number.
+- Drag items straight onto Storage.
+- Merge bonuses spring out of the merge and land in their square.
+- The Static Sale gets a proper banner with the SALE! starburst, and asks you to accept it first; the catcher goes to the reward spot.
+- The order strip scrolls sideways and shows every mission type on its card: Story, Order, Sale Order, Daily, Trip and the new RUSH orders (30 minutes, big tips in coins and gems).
+- Order cards keep the same size however many there are.
+- Shop: daily stock can be bought with coins or gems. Energy refills come in coins and gems, 5 of each per day. A supply crate for coins and a big crate for gems.
+- Crates can be opened at once with gems; cobwebs can be cut free with gems. A crate keeps its timer when you move it.
+- Library: it scrolls, the i button opens it right at that item, there is a Bonuses tab, every find pays gems and a finished chain pays 25. Machines animate in their own tiles.
+- Every Missions tab has an i button. Tap any icon on a reward screen to see what it is.
+- Messages are centred and styled. Discord link in Settings. Lower-case i buttons.
+
 ### 0.2.7 - 2026-12-07
 
 - The Library only shows items you have made yourself, by merging or from a machine. Cobwebbed stock no longer counts.
