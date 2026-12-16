@@ -43,6 +43,14 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.17 - 2026-12-16
+
+- NEW WEEKLY EVENT: DRIVE-IN MOVIE NIGHT with Slick. His Popcorn Cart pops film reels: merge them from a film strip up to a golden premiere ticket, cash them in, climb the prize track. Three weekly events now take turns.
+- NEW SEASONAL EVENT: NEON NEW YEAR (opens Dec 28), two weeks at the party with its own board and energy (confetti). A firework rack and a jukebox (8 levels each), Fireworks and Party chains (10 tiers each), 12 tasks with the cast, a 30-step track, and two keepsakes: a party hat for SAL and a Disco Ball for your main board.
+- Events finished before 0.2.16 now wrap up: a finished weekly event's machine rolls away, a finished season asks END EVENT or PLAY ENDLESS, finished events no longer offer a bet, and a bet placed on an already finished track is refunded.
+- SAL wears his newest hat.
+- The shop's SAL has room for his hats.
+
 ### 0.2.16 - 2026-12-16
 
 - Hourglasses speed up crates too: drop one on a crate to start it unpacking and take its time off the wait. Whatever the crate doesn't need stays in the hourglass.
