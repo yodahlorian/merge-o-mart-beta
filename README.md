@@ -43,6 +43,12 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.10 - 2026-12-15
+
+- Machines recharge a set of charges every 60 seconds at every level. Event machines keep their 10 minutes.
+- Double bubbles have a DECLINE button (in the item panel and the bubble pop-up). Declined or timed-out bubbles turn into one coin on the board.
+- Double bubbles turn up a little more often.
+
 ### 0.2.9 - 2026-12-15
 
 - Energy over the cap was never lost, but it looked like it: the bar now turns orange and shows how much extra you hold.
