@@ -43,6 +43,11 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.12 - 2026-12-15
+
+- Storage grows with every slot you buy.
+- Organize storage: drag items to rearrange, or sort by NAME, TYPE or RARITY, ascending or descending. A tap still puts an item back on the board.
+
 ### 0.2.11 - 2026-12-15
 
 - The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.
