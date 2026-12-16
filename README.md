@@ -43,6 +43,19 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.11 - 2026-12-15
+
+- The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.
+- The i on an event item opens its event page.
+- Messages no longer slip out of their box.
+
+### 0.2.11 - 2026-12-15
+
+- The Library has an EVENTS tab: the Static Sale (catcher, stamps) and the Solar Scout Jamboree (cookies, camping gear, cookie oven, campfire, badge press), each with its status and the same gem rewards for every find.
+- The i on an event item opens its event page.
+- SAL wearing his scout hat no longer shows up as a grey box.
+- Messages no longer slip out of their box.
+
 ### 0.2.10 - 2026-12-15
 
 - Machines recharge a set of charges every 60 seconds at every level. Event machines keep their 10 minutes.
