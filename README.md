@@ -43,6 +43,12 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.20 - 2026-12-16
+
+- NEW WEEKLY EVENT: ZORBLATT PHOTO WEEK. The Zorblatts lend you their Flash Camera: tap it for snapshots and merge them up to a golden frame. Six weekly events now take turns.
+- NEW SEASONAL EVENT: MISS GALAXY PAGEANT (opens May 15), two weeks at the pageant with its own board and energy (applause). A sash press and a spotlight stage (8 levels each), Sashes and Crowns chains (10 tiers each), 12 tasks with the contestants and the cast, and a tiara for SAL.
+- KEEPSAKE MACHINE RANK 6: the Spotlight. Merge two rank-5 keepsake machines to reach it.
+
 ### 0.2.19 - 2026-12-16
 
 - NEW WEEKLY EVENT: SAUCER SWAP MEET with Glib's cousins from Ninefold. Their Trade Saucer hovers and beams up trade chips: merge trade tokens up to a Ninefold treasure. Five weekly events now take turns.
