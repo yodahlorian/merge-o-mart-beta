@@ -43,6 +43,13 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.22 - 2026-12-17
+
+- FIVE NEW WEEKLY EVENTS: LUNAR BAKE-OFF (Gloria's Moon Oven, pies up to the golden spoon), THE SCIENCE FAIR (Volta and Quill's Lab Bench, beakers up to the blue ribbon), RADIO QUIZ NIGHT (SAL's Quiz Radio, question cards up to the golden mic), ROBO-PET SHOW (Penny's Pet Dryer, robo-pets up to the golden pup) and ROCKET DERBY (Dash's Launch Pad, checkered flags up to the derby cup). Twelve weekly events now take turns.
+- NEW SEASONAL EVENT: MARTIAN HARVEST FESTIVAL (opens Oct 17), two weeks at the festival with its own board and energy (candy corn). A pumpkin patch and a candy cauldron (8 levels each), Pumpkins and Treats chains (10 tiers each), 12 tasks with the cast, and a witch hat for SAL. That completes the calendar: eight seasons a year.
+- KEEPSAKE MACHINE RANK 8: the Cider Press. Merge two rank-7 keepsake machines to reach it.
+- Library: every new event, chain and machine is listed.
+
 ### 0.2.21 - 2026-12-17
 
 - NEW WEEKLY EVENT: COMET PETE'S GOLD RUSH. Pete's Sluice Cart pans for gold: merge nuggets up to the mother lode. Seven weekly events now take turns.
