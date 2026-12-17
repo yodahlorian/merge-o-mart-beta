@@ -43,6 +43,12 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.21 - 2026-12-17
+
+- NEW WEEKLY EVENT: COMET PETE'S GOLD RUSH. Pete's Sluice Cart pans for gold: merge nuggets up to the mother lode. Seven weekly events now take turns.
+- NEW SEASONAL EVENT: SPACE RACE SUMMER (opens Jul 1), two weeks on the launch pad with its own board and energy (countdown). A parts lathe and a fuel pump (8 levels each), Rocket Parts and Fuel chains (10 tiers each), 12 tasks with the cast, and a flight cap with goggles for SAL.
+- KEEPSAKE MACHINE RANK 7: the Launch Tower. Merge two rank-6 keepsake machines to reach it.
+
 ### 0.2.20 - 2026-12-16
 
 - NEW WEEKLY EVENT: ZORBLATT PHOTO WEEK. The Zorblatts lend you their Flash Camera: tap it for snapshots and merge them up to a golden frame. Six weekly events now take turns.
