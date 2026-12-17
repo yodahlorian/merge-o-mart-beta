@@ -43,6 +43,12 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.19 - 2026-12-16
+
+- NEW WEEKLY EVENT: SAUCER SWAP MEET with Glib's cousins from Ninefold. Their Trade Saucer hovers and beams up trade chips: merge trade tokens up to a Ninefold treasure. Five weekly events now take turns.
+- NEW SEASONAL EVENT: HYDROPONIC BLOOM (opens Apr 1), two weeks in the greenhouse with its own board and energy (water drops). A grow tank and a sprinkler cart (8 levels each), Flowers and Veg chains (10 tiers each), 12 tasks with the cast, and a flower pot for SAL's head.
+- ONE KEEPSAKE MACHINE: no more one-off bonus machines. Every seasonal event now gives a rank-1 copy of the Keepsake Machine; merge copies to rank it up (badge press, cocoa fountain, disco ball, love-o-meter, greenhouse). Higher ranks bank more and give better rewards. Any old bonus machines you have become rank-1 copies.
+
 ### 0.2.18 - 2026-12-16
 
 - NEW WEEKLY EVENT: ROBOT RODEO with Sparks. His Wind-up Corral sends tin robots trotting: merge wind-ups from a key up to a golden bronco bot, cash them in, climb the prize track. Four weekly events now take turns.
