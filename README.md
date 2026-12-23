@@ -43,6 +43,13 @@ Cobwebbed items are freed by merging the same item onto them.
 
 
 
+### 0.2.23 - 2026-12-22
+
+- FIX: event items could be put in Storage from the event board, and Storage only ever empties onto the main board, so they got stuck. The Store button is gone on the event board, and any event items already stuck in Storage or on the main board go back to the event board (or turn into coins if that event is over).
+- Family colours are now a glowing border around the square instead of a halo behind the item. Machines glow strong, their items softer.
+- Every family's art is recoloured in its family colour, machines and items alike: drinks blue, food green, weapons red, gear orange, rides yellow, robots purple. You can tell a family at a glance.
+- Atomic Boosters and Atom Splitters stack: drop one on another of the same kind and they share one square (the square shows how many). Each use spends one.
+
 ### 0.2.22 - 2026-12-17
 
 - FIVE NEW WEEKLY EVENTS: LUNAR BAKE-OFF (Gloria's Moon Oven, pies up to the golden spoon), THE SCIENCE FAIR (Volta and Quill's Lab Bench, beakers up to the blue ribbon), RADIO QUIZ NIGHT (SAL's Quiz Radio, question cards up to the golden mic), ROBO-PET SHOW (Penny's Pet Dryer, robo-pets up to the golden pup) and ROCKET DERBY (Dash's Launch Pad, checkered flags up to the derby cup). Twelve weekly events now take turns.
